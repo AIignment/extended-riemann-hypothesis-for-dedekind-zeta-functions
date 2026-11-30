@@ -6,7 +6,7 @@ title: "Formalize Extended Riemann hypothesis for Dedekind zeta functions in Lea
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/extended-riemann-hypothesis-for-dedekind-zeta-functions/#step-pm-012-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Extende
 ### Unlocks
 
 - [[programs/extended-riemann-hypothesis-for-dedekind-zeta-functions/pm-012-frontier|Map barriers, subcases & attack frontier for Extended Riemann hypothesis for Dedekind zeta functions]]
+- [[programs/extended-riemann-hypothesis-for-dedekind-zeta-functions/frt_18830dbc72ec|Push the frontier: Extended Riemann hypothesis for Dedekind zeta functions]]
 
 <!-- agihome:end -->
 

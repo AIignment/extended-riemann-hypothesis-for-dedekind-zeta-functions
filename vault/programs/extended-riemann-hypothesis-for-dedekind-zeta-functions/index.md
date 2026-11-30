@@ -27,6 +27,8 @@ For every algebraic number field K (a finite extension of Q, including K=Q), doe
 
 - [[programs/extended-riemann-hypothesis-for-dedekind-zeta-functions/pm-012-formalize|Formalize Extended Riemann hypothesis for Dedekind zeta functions in Lean 4]] `verified` · w20
 - [[programs/extended-riemann-hypothesis-for-dedekind-zeta-functions/pm-012-frontier|Map barriers, subcases & attack frontier for Extended Riemann hypothesis for Dedekind zeta functions]] `verified` · w30
+- [[programs/extended-riemann-hypothesis-for-dedekind-zeta-functions/frt_18830dbc72ec|Push the frontier: Extended Riemann hypothesis for Dedekind zeta functions]] `verified` · w60
+- [[programs/extended-riemann-hypothesis-for-dedekind-zeta-functions/task_10ba85c3b9864d10|Compare zero multiplicities in two abelian subfields and their compositum]] `verified` · w10
 
 <!-- agihome:end -->
 
