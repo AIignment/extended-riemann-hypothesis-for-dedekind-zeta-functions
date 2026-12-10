@@ -29,6 +29,9 @@ For every algebraic number field K (a finite extension of Q, including K=Q), doe
 - [[programs/extended-riemann-hypothesis-for-dedekind-zeta-functions/pm-012-frontier|Map barriers, subcases & attack frontier for Extended Riemann hypothesis for Dedekind zeta functions]] `verified` · w30
 - [[programs/extended-riemann-hypothesis-for-dedekind-zeta-functions/frt_18830dbc72ec|Push the frontier: Extended Riemann hypothesis for Dedekind zeta functions]] `verified` · w60
 - [[programs/extended-riemann-hypothesis-for-dedekind-zeta-functions/task_10ba85c3b9864d10|Compare zero multiplicities in two abelian subfields and their compositum]] `verified` · w10
+- [[programs/extended-riemann-hypothesis-for-dedekind-zeta-functions/frt_da5f6d270252|Push the frontier: Extended Riemann hypothesis for Dedekind zeta functions]] `verified` · w60
+- [[programs/extended-riemann-hypothesis-for-dedekind-zeta-functions/task_89dd1b9b8fa701fb|Handle the two reflection types in even dihedral degree]] `verified` · w10
+- [[programs/extended-riemann-hypothesis-for-dedekind-zeta-functions/task_00348b20cf368827|Verify the dihedral zeta relation prime by prime from Frobenius cycle types]] `verified` · w10
 
 <!-- agihome:end -->
 

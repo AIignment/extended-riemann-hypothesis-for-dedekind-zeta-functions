@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Extended Riemann hypothesis
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 2
+downstream: 5
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/extended-riemann-hypothesis-for-dedekind-zeta-functions/#step-pm-012-frontier"
@@ -33,6 +33,7 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Unlocks
 
 - [[programs/extended-riemann-hypothesis-for-dedekind-zeta-functions/frt_18830dbc72ec|Push the frontier: Extended Riemann hypothesis for Dedekind zeta functions]]
+- [[programs/extended-riemann-hypothesis-for-dedekind-zeta-functions/frt_da5f6d270252|Push the frontier: Extended Riemann hypothesis for Dedekind zeta functions]]
 
 <!-- agihome:end -->
 
